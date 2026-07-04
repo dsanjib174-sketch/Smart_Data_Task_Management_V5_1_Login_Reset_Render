@@ -1,0 +1,14 @@
+<%- include('../partials/header') %>
+<div class="login-card">
+  <h1>Login</h1>
+  <form method="post" action="/login">
+    <label>Email</label>
+    <input name="email" type="email" required>
+    <label>Password</label>
+    <input name="password" type="password" required>
+    <button>Login</button>
+  </form>
+  <p><a href="/forgot-password">Forgot / Reset Password</a></p>
+  <p class="muted">Default seed login: admin@smartdata.local / Admin@12345</p>
+</div>
+<%- include('../partials/footer') %>
